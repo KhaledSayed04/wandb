@@ -1,0 +1,5 @@
+wandb
+torch
+transformers
+psutil
+huggingface_hub
